@@ -12,9 +12,11 @@
   "type": "module",
   "dependencies": {
     "@hono/node-server": "^2.0.1",
+    "axios": "^1.16.0",
     "dotenv": "^17.4.2",
     "hono": "^4.12.18",
     "openai": "^6.36.0",
+    "sharp": "^0.34.5",
     "zod": "^4.4.3"
   },
   "devDependencies": {
