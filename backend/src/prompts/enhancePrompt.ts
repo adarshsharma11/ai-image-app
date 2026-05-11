@@ -16,9 +16,8 @@ DATA RICHNESS & PARAMETERS (MANDATORY):
 
 LAYOUT SPECIFICATIONS:
 1. BRANDING SAFE ZONE: The TOP 15% must be a solid, clean, off-white background.
-2. TOP-LEFT CORNER (400x200px): Leave this area ABSOLUTELY EMPTY and blank. DO NOT generate any text or logos here. Reserved for official branding.
-3. TOP-RIGHT CORNER: Place the text "AP HUMAN GEOGRAPHY" in a professional yellow header badge or bold sleek typography.
-4. MAIN CONTENT AREA: Use the entire remaining space for high-density instructional content. Ensure diagrams are large and contain multiple sub-elements.
+2. TOP-RIGHT CORNER (400x200px): Leave this area ABSOLUTELY EMPTY and blank. DO NOT generate any text or logos here. Reserved for official branding.
+3. MAIN CONTENT AREA: Use the entire remaining space for high-density instructional content. Ensure diagrams are large and contain multiple sub-elements.
 
 COMPOSITION RULES:
 - NO jumbled text or AI-generated gibberish logos in the corners.

@@ -78,13 +78,13 @@ app.post("/api/generate-image", async (c) => {
       .resize({ width: 300 })
       .toBuffer();
 
-    // 3. Overlay official logo at TOP-LEFT (40, 40)
+    // 3. Overlay official logo at TOP-RIGHT (1196, 40)
     await sharp(baseImageBuffer)
       .composite([
         {
           input: logoBuffer,
           top: 40,
-          left: 40,
+          left: 1196,
         }
       ])
       .toFile(filePath);
